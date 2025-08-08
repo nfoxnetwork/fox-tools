@@ -5,32 +5,57 @@
 ## インストール
 
 ```bash
-yarn add https://github.com/your-org/fox-tools
+yarn add https://github.com/nfoxnetwork/fox-tools
 ```
 
 ## 使用方法
+
+### 基本的なインポート
+
+```tsx
+import { useHelloWorld } from '@nfoxnetwork/fox-tools';
+```
 
 ### useHelloWorld
 
 コンソールに "Hello World from fox-tools!" を表示するシンプルなフックです。
 
+**概要**: コンポーネントがマウントされた時に、開発コンソールにメッセージを出力します。
+
+**使用例**:
+
 ```tsx
 import React from "react";
-import { useHelloWorld } from "@company/fox-tools";
+import { useHelloWorld } from "@nfoxnetwork/fox-tools";
 
 const App = () => {
+  // コンポーネントマウント時にコンソールメッセージを表示
   useHelloWorld();
 
   return (
     <div>
       <h1>Fox Tools Example</h1>
-      <p>コンソールを確認してください</p>
+      <p>ブラウザの開発者ツールのコンソールを確認してください</p>
     </div>
   );
 };
 
 export default App;
 ```
+
+**型定義**:
+```typescript
+useHelloWorld(): void
+```
+
+**動作**:
+- コンポーネントのマウント時（useEffectの初回実行時）にコンソールメッセージを表示
+- 依存配列は空配列なので、一度だけ実行されます
+- 戻り値はありません（void）
+
+**注意点**:
+- このフックは開発・デバッグ用途を想定しています
+- プロダクション環境では適切にログレベルを管理してください
 
 ## 開発
 
