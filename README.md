@@ -13,7 +13,7 @@ yarn add https://github.com/nfoxnetwork/fox-tools
 ### 基本的なインポート
 
 ```tsx
-import { useHelloWorld } from '@nfoxnetwork/fox-tools';
+import { useHelloWorld } from "@nfoxnetwork/fox-tools";
 ```
 
 ### useHelloWorld
@@ -44,16 +44,19 @@ export default App;
 ```
 
 **型定義**:
+
 ```typescript
 useHelloWorld(): void
 ```
 
 **動作**:
-- コンポーネントのマウント時（useEffectの初回実行時）にコンソールメッセージを表示
+
+- コンポーネントのマウント時（useEffect の初回実行時）にコンソールメッセージを表示
 - 依存配列は空配列なので、一度だけ実行されます
 - 戻り値はありません（void）
 
 **注意点**:
+
 - このフックは開発・デバッグ用途を想定しています
 - プロダクション環境では適切にログレベルを管理してください
 
