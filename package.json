@@ -1,0 +1,50 @@
+{
+  "name": "@nfoxnetwork/fox-tools",
+  "version": "1.0.0",
+  "description": "Internal utility library for React applications",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "clean": "rimraf dist",
+    "prepare": "yarn clean && yarn build",
+    "release": "standard-version",
+    "release:minor": "standard-version --release-as minor",
+    "release:major": "standard-version --release-as major",
+    "release:patch": "standard-version --release-as patch",
+    "release:first": "standard-version --first-release"
+  },
+  "keywords": [
+    "react",
+    "hooks",
+    "utility",
+    "typescript"
+  ],
+  "author": "Your Company",
+  "license": "UNLICENSED",
+  "peerDependencies": {
+    "react": ">=16.8.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "react": "^18.2.0",
+    "rimraf": "^5.0.0",
+    "standard-version": "^9.5.0",
+    "typescript": "^5.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/your-org/fox-tools.git"
+  }
+}
